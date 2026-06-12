@@ -1,0 +1,16 @@
+{
+  "certifications": [
+    {
+      "id": "AZ-204",
+      "skills": ["API Development", "Azure Functions", "Storage"],
+      "recommended_hours": 20,
+      "pass_threshold": 75
+    },
+    {
+      "id": "AZ-400",
+      "skills": ["CI/CD", "Monitoring", "GitHub Actions"],
+      "recommended_hours": 25,
+      "pass_threshold": 80
+    }
+  ]
+}
